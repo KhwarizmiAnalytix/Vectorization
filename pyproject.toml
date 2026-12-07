@@ -9,5 +9,6 @@ target-version = "py312"
 
 [tool.ruff.format]
 
+
 [tool.codespell]
-skip = "ThirdParty,.git,build,build_*,__pycache__"
+skip = "ThirdParty,third_party,vendor,.git,build,build_*,build-*,bazel-*,.venv,__pycache__"

@@ -2,6 +2,7 @@
 name = "vectorization"
 version = "1.0.0"
 description = "Standalone C++ vectorization library"
+license = "PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial"
 
 [tool.ruff]
 line-length = 88

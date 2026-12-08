@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 # =============================================================================
 # Xcode Toolchain
 # Configuration Module When building with the Xcode generator, this module configures CMake to use

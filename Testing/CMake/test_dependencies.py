@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Exercise public option forwarding against the pinned dependency projects."""
 
 import json
@@ -124,7 +127,7 @@ class DependencyTests(unittest.TestCase):
             )
             cache = configure(
                 f"-DVECTORIZATION_CPU_BACKEND={requested}",
-                "-DVECTORIZATION_CXX_STANDARD=17",
+                "-DVECTORIZATION_CXX_STANDARD=20",
             )
             for prefix in ("VECTORIZATION", "SCALARS", "LINALG"):
                 self.assertEqual(cache[f"{prefix}_CPU_BACKEND"], "no")

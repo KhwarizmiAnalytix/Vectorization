@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """HIP compilation through Bazel's selected ROCm Clang C++ toolchain."""
 
 load("@bazel_skylib//rules:copy_file.bzl", "copy_file")

@@ -420,8 +420,8 @@ jobs:
             cmake_flags: --lto-mode=thin
           - name: lto-full
             cmake_flags: --lto-mode=full
-          - name: cxx17
-            cmake_flags: --cxx-standard=17
+          - name: cxx20
+            cmake_flags: --cxx-standard=20
           - name: cxx23
             cmake_flags: --cxx-standard=23
           - name: linker-lld

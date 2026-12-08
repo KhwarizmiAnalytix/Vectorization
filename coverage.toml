@@ -20,7 +20,8 @@ modules = ["Vectorization"]
 [coverage.gcc]
 # lcov 2.x treats "inconsistent" end-line data from GCC 15 instrumentation as
 # a fatal error; add it to the ignore list so coverage collection succeeds.
-lcov_ignore_errors = ["mismatch", "negative", "gcov", "inconsistent"]
+# "unused": unmatched exclude patterns must not abort lcov filtering.
+lcov_ignore_errors = ["mismatch", "negative", "gcov", "inconsistent", "unused"]
 
 [coverage.exclude]
 patterns = [

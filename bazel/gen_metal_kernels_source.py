@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Substitutes @SCALARS_METAL_KERNEL_SOURCE@ in metal_kernels_source.h.in with the raw
 contents of kernels.metal — the Bazel equivalent of CMake's
 `configure_file(... metal_kernels_source.h.in metal_kernels_source.h @ONLY)`.

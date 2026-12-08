@@ -1,8 +1,7 @@
+// SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 /*
- * XSigma: High-Performance Quantitative Library
- *
- * SPDX-License-Identifier: GPL-3.0-or-later OR Commercial
- *
  * Shared helpers for BenchmarkSimdUnary*.cpp: vectorized tensor ops (::op) vs scalar loops.
  * Scalar path uses <cmath> where defined, plus std::sqr / std::invsqrt / std::cdf / std::inv_cdf
  * from scalar_helper_functions.h (same reference as expression templates).

@@ -1,8 +1,7 @@
+// SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 /*
- * Vectorization: High-Performance Quantitative Library
- *
- * SPDX-License-Identifier: GPL-3.0-or-later OR Commercial
- *
  * CPU baselines for design phases P0/P2/P3/P5. All inputs and outputs are
  * preallocated except CPU_TensorAllocFree and the staged CPU_ProductEpilogue
  * references, which allocate the product temporary they measure. Bytes are logical reads/writes,

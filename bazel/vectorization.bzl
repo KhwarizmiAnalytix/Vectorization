@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Compiler options and feature definitions for Vectorization targets."""
 
 # C++ standard for Vectorization — mirrors CMake VECTORIZATION_CXX_STANDARD (default: 20)

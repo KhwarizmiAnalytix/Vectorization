@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Expose an installed ROCm SDK without modifying vendor sources.
 
 Only fetched when a HIP target is selected. Device compilation uses the

@@ -1,8 +1,7 @@
+// SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 /*
- * XSigma: High-Performance Quantitative Library
- *
- * SPDX-License-Identifier: GPL-3.0-or-later OR Commercial
- *
  * N-D tensor correctness tests against LibTorch.
  * Verifies that elementwise kernels produce correct results for 3-D {3,8,9}
  * and 4-D {2,3,8,9} shapes (trailing dimension is non-multiple of SIMD width).

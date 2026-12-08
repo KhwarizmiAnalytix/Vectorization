@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 # Standalone Vectorization; reusable through add_subdirectory or FetchContent.
 cmake_minimum_required(VERSION 3.22)
 cmake_policy(SET CMP0069 NEW)
@@ -180,11 +183,11 @@ set(VECTORIZATION_CACHE_BACKEND "none"
 set_property(CACHE VECTORIZATION_CACHE_BACKEND PROPERTY STRINGS none ccache sccache buildcache)
 mark_as_advanced(VECTORIZATION_CACHE_BACKEND)
 set(VECTORIZATION_CXX_STANDARD "20" CACHE STRING
-                                          "C++ standard for Vectorization. Options: 11 14 17 20 23"
+                                          "C++ standard for Vectorization. Options: 20 23"
 )
-set_property(CACHE VECTORIZATION_CXX_STANDARD PROPERTY STRINGS 11 14 17 20 23)
-if(NOT VECTORIZATION_CXX_STANDARD MATCHES "^(11|14|17|20|23)$")
-  message(FATAL_ERROR "VECTORIZATION_CXX_STANDARD must be one of: 11 14 17 20 23")
+set_property(CACHE VECTORIZATION_CXX_STANDARD PROPERTY STRINGS 20 23)
+if(NOT VECTORIZATION_CXX_STANDARD MATCHES "^(20|23)$")
+  message(FATAL_ERROR "VECTORIZATION_CXX_STANDARD must be one of: 20 23")
 endif()
 
 # SVE vector register width. The current backend/sve/ implementation only supports 128 bits.

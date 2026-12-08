@@ -1,0 +1,13 @@
+XSigma Commercial Licence (LicenseRef-Commercial)
+Copyright (c) 2025-2026 XSigma
+
+This file grants no rights by itself.
+
+Commercial use of this software is permitted only under a separate written
+agreement signed by XSigma. The free licence (PolyForm-Noncommercial-1.0.0)
+does not cover commercial purposes.
+
+To obtain a commercial licence:
+
+  Email:   licensing@xsigma.co.uk
+  Website: https://www.xsigma.co.uk

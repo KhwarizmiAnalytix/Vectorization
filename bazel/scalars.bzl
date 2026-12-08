@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Scalars backend settings follow Vectorization's CPU/GPU selection."""
 
 load("//bazel:vectorization.bzl", "vectorization_arch_copts", "vectorization_copts", "vectorization_gpu_copts")

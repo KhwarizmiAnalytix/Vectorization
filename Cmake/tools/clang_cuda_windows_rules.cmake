@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 # CUDA rule override for clang-cl as the CUDA compiler. Registered as
 # CMAKE_USER_MAKE_RULES_OVERRIDE_CUDA by Cmake/tools/cuda.cmake before CUDA is
 # enabled, so CMake includes it right after its own CUDA platform rules.

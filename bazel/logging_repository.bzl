@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Local checkout of ThirdParty/Logging with this repo's overlay BUILD.
 
 Copies first-party Logging sources, drops nested BUILD files, and writes

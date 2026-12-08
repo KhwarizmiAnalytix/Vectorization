@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 # Vectorization owns the public configuration; dependencies own implementation
 # and package discovery. Never forward an unrelated feature to every dependency.
 function(vectorization_forward_dependency prefix target)

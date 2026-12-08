@@ -16,3 +16,7 @@ Checks: >
 WarningsAsErrors: '*'
 HeaderFilterRegex: '(^|.*/)(include|src|Testing|Tests|examples|Examples)/'
 FormatStyle: file
+# These public namespaces explicitly require an int enum ABI in AGENTS.md.
+# Keep the size check active for other namespaces.
+CheckOptions:
+  performance-enum-size.EnumIgnoreList: '^datetime::.*;^instruments::.*;^market::.*'

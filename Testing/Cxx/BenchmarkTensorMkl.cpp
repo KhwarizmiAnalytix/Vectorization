@@ -1,8 +1,7 @@
+// SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 /*
- * Vectorization: High-Performance Quantitative Library
- *
- * SPDX-License-Identifier: GPL-3.0-or-later OR Commercial
- *
  * Tensor throughput benchmarks: Vectorization tensor<T> vs Intel MKL VML.
  *
  * Measures elements/sec for common unary element-wise ops.

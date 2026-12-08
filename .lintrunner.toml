@@ -131,7 +131,7 @@ command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=[[:b
 code = 'TABS'
 include_patterns = ['**']
 exclude_patterns = ['.lintrunner.toml', 'ThirdParty/**', '.git/**', 'bazel-*/**', 'build/**', 'build_*/**', '.gitmodules', 'Makefile', "third_party/**", "vendor/**", "build-*/**", "build.backup-*/**", ".build-backups/**", "out/**", "cmake-build-*/**", ".venv/**", "venv/**", ".lintbin/**", ".lint-tool/**", ".lintrunner-cache/**", ".mypy_cache/**", ".ruff_cache/**", "**/__pycache__/**"]
-command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=	', '--linter-name=TABS', '--error-name=tabs in code', '--replace-pattern=s/	/  /g', '--error-description=Please use spaces instead of tabs.', '--', '@{{PATHSFILE}}']
+command = ['python3', '-m', "lint_tool.launcher", "grep_linter", "--pattern=\t", '--linter-name=TABS', '--error-name=tabs in code', "--replace-pattern=s/\t/  /g", '--error-description=Please use spaces instead of tabs.', '--', '@{{PATHSFILE}}']
 
 # ==============================================================================
 # TEXT & SPELLING
@@ -182,7 +182,7 @@ include_patterns = [
     'Testing/**/*.cpp',
 ]
 exclude_patterns = ['ThirdParty/**', '.git/**', "third_party/**", "vendor/**", "bazel-*/**", "build/**", "build_*/**", "build-*/**", "build.backup-*/**", ".build-backups/**", "out/**", "cmake-build-*/**", ".venv/**", "venv/**", ".lintbin/**", ".lint-tool/**", ".lintrunner-cache/**", ".mypy_cache/**", ".ruff_cache/**", "**/__pycache__/**"]
-command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=Copyright|SPDX-License-Identifier', '--linter-name=COPYRIGHT', '--error-name=has copyright header', '--error-description=File includes copyright/SPDX header.', '--', '@{{PATHSFILE}}']
+command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=Copyright|SPDX-License-Identifier', '--require-match', '--linter-name=COPYRIGHT', '--error-name=missing copyright header', '--error-description=File must include a copyright/SPDX header.', '--', '@{{PATHSFILE}}']
 
 # ==============================================================================
 # CI/CD & SCRIPTS
@@ -249,7 +249,7 @@ command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=LOG\
 code = 'NOQA'
 include_patterns = ['**/*.py', '**/*.cpp', '**/*.h']
 exclude_patterns = ['ThirdParty/**', '.git/**', 'build/**', 'src/logger.cpp', 'src/backend/**', "third_party/**", "vendor/**", "bazel-*/**", "build_*/**", "build-*/**", "build.backup-*/**", ".build-backups/**", "out/**", "cmake-build-*/**", ".venv/**", "venv/**", ".lintbin/**", ".lint-tool/**", ".lintrunner-cache/**", ".mypy_cache/**", ".ruff_cache/**", "**/__pycache__/**"]
-command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=noqa|pylint:.*disable', '--linter-name=NOQA', '--error-name=suppression directive found', '--error-description=Code has inline suppressions; review if necessary or remove.', '--', '@{{PATHSFILE}}']
+command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--comments-only', '--pattern=noqa|pylint:.*disable', '--linter-name=NOQA', '--error-name=suppression directive found', '--error-description=Code has inline suppressions; review if necessary or remove.', '--', '@{{PATHSFILE}}']
 
 [[linter]]
 code = 'PYPIDEP'
@@ -261,7 +261,7 @@ command = ["python3", "-m", "lint_tool.launcher", "pypidep_linter", "--", "@{{PA
 code = 'TYPEIGNORE'
 include_patterns = ['**/*.py']
 exclude_patterns = ['ThirdParty/**', '.git/**', 'build/**', '__pycache__/**', "third_party/**", "vendor/**", "bazel-*/**", "build_*/**", "build-*/**", "build.backup-*/**", ".build-backups/**", "out/**", "cmake-build-*/**", ".venv/**", "venv/**", ".lintbin/**", ".lint-tool/**", ".lintrunner-cache/**", ".mypy_cache/**", ".ruff_cache/**", "**/__pycache__/**"]
-command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--pattern=type:.*ignore', '--linter-name=TYPEIGNORE', '--error-name=type ignore directive', '--error-description=Code has type ignore; review necessity.', '--', '@{{PATHSFILE}}']
+command = ['python3', '-m', "lint_tool.launcher", "grep_linter", '--comments-only', '--pattern=type:.*ignore', '--linter-name=TYPEIGNORE', '--error-name=type ignore directive', '--error-description=Code has type ignore; review necessity.', '--', '@{{PATHSFILE}}']
 
 [[linter]]
 code = 'TYPENOSKIP'

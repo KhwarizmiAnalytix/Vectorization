@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 XSigma
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 OR LicenseRef-Commercial
+
 """Vectorization Bazel Build Configuration Script.
 
 Design follows KhwarizmiAnalytix/Logging's Scripts/setup_bazel.py (dotted-token
@@ -223,7 +226,7 @@ class VectorizationBazelConfiguration:
 
             if arg_lower in ["debug", "release", "relwithdebinfo"]:
                 self.build_type = arg_lower
-            elif arg_lower in ["cxx17", "cxx20", "cxx23"]:
+            elif arg_lower in ["cxx20", "cxx23"]:
                 self.cxx_standard = arg_lower
             elif arg_lower in _CPU_BACKENDS:
                 self.cpu_backend = arg_lower
@@ -938,7 +941,7 @@ def print_help() -> None:
     print("\nCompiler (via --repo_env=CC=/CXX=; default: Clang):")
     print("  clang | gcc | clang-15 | gcc-13 | ...")
     print("\nC++ Standard:")
-    print("  cxx17 | cxx20 (default, from .bazelrc) | cxx23")
+    print("  cxx20 (default, from .bazelrc) | cxx23")
     print("\nCPU SIMD backend (mirrors CMake VECTORIZATION_CPU_BACKEND; default 'no'):")
     print("  no | sse | avx | avx2 | avx512 | neon | sve")
     print("  --cpu_backend=avx2  (same, long form)")

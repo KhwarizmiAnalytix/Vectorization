@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KhwarizmiAnalytix/Vectorization/actions/workflows/ci.yml/badge.svg)](https://github.com/KhwarizmiAnalytix/Vectorization/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/KhwarizmiAnalytix/Vectorization/branch/main/graph/badge.svg)](https://codecov.io/gh/KhwarizmiAnalytix/Vectorization)
-[![License: GPL v3 / Commercial](https://img.shields.io/badge/license-GPL--3.0--or--later%20%2F%20commercial-blue.svg)](LICENSE)
+[![License: noncommercial or commercial](https://img.shields.io/badge/license-noncommercial%20%2F%20commercial-blue.svg)](LICENSE)
 
 Standalone C++20 Vectorization library extracted from XSigma. Public target: `Vectorization::Vectorization`.
 
@@ -324,7 +324,7 @@ benchmark after changing any of them.
 |----------------|---------|---------|
 | `VECTORIZATION_CPU_BACKEND` | host-dependent | `no`, `sse`, `avx`, `avx2`, `avx512`, `neon`, `sve`; AVX2 on recognised x86, NEON on AArch64, otherwise `no` |
 | `VECTORIZATION_GPU_BACKEND` | `none` | `none`, `cuda`, `hip`, `metal` — which GPU runtime the evaluator compiles against; independent of `VECTORIZATION_CPU_BACKEND`, both can be active at once |
-| `VECTORIZATION_CXX_STANDARD` | `20` | `11`, `14`, `17`, `20`, `23` |
+| `VECTORIZATION_CXX_STANDARD` | `20` | `20`, `23` |
 
 ### GPU backend (CUDA / HIP / Metal)
 
@@ -460,3 +460,14 @@ Bazel CI uses the same action style and the options listed by
 ```sh
 python Scripts/setup_bazel.py build.test --target //Testing/... --compiler default --test-output errors
 ```
+
+## License
+
+<!-- license:begin (managed by lint-tool license) -->
+Dual licensed:
+
+- **Free for noncommercial use**, including research, study and academic work, under [PolyForm-Noncommercial-1.0.0](LICENSE).
+- **Commercial use requires a commercial licence** from XSigma: <licensing@xsigma.co.uk>.
+
+Third-party material keeps its own licence.
+<!-- license:end -->

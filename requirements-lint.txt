@@ -1,4 +1,4 @@
-# Shared Logging lint environment; install lint-tool from source until release.
+# Shared linting environment; install lint-tool from source until release.
 lintrunner==0.12.7
 lint-tool==2026.12.7
 tomlkit==0.13.3

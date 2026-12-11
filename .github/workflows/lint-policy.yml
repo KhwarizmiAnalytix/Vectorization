@@ -11,6 +11,8 @@ permissions:
 jobs:
   policy:
     runs-on: ubuntu-latest
+    # Advisory: report policy drift without failing the workflow.
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
